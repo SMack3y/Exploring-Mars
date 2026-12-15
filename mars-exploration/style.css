@@ -1,0 +1,249 @@
+cat > mars-exploration/style.css <<'EOF'
+/* EXPLORING MARS - WEBSITE DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4eee8;
+    color: #292321;
+    line-height: 1.7;
+}
+
+header {
+    background: #211b1b;
+    color: white;
+    padding: 18px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navbar h2 {
+    color: #e87545;
+    letter-spacing: 2px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #ef9066;
+}
+
+#menu-toggle {
+    display: none;
+    background: #b64e30;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 570px;
+    background:
+        linear-gradient(rgba(20, 15, 15, .55),
+        rgba(20, 15, 15, .65)),
+        url("../Images/mars-banner.jpg") center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.8rem);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.button {
+    background: #d45c37;
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.button:hover {
+    background: #a94127;
+    transform: translateY(-3px);
+}
+
+.section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 2.5rem;
+    color: #a6422a;
+    margin-bottom: 25px;
+}
+
+.section > p {
+    max-width: 850px;
+    margin: 0 auto 25px;
+}
+
+.rover-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 35px;
+    text-align: left;
+}
+
+.rover-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,.12);
+    transition: transform .3s;
+    padding-bottom: 25px;
+}
+
+.rover-card:hover {
+    transform: translateY(-6px);
+}
+
+.rover-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.rover-card h3 {
+    color: #a6422a;
+    font-size: 1.8rem;
+    margin: 20px 25px 10px;
+}
+
+.rover-card p {
+    margin: 12px 25px;
+}
+
+.rover-card a {
+    display: inline-block;
+    margin: 15px 25px;
+    color: #a6422a;
+    font-weight: bold;
+}
+
+.rover-card a:hover {
+    color: #652719;
+}
+
+.landscape {
+    width: 100%;
+    max-width: 950px;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+footer {
+    background: #211b1b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer p {
+    margin: 8px auto;
+    max-width: 850px;
+}
+
+footer a {
+    color: #f09a72;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #e87545;
+    outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        gap: 15px;
+    }
+
+    #menu-toggle {
+        display: block;
+    }
+
+    .navbar ul {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .navbar ul.show {
+        display: flex;
+    }
+
+    .rover-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
+EOF
