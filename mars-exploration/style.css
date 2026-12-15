@@ -66,7 +66,7 @@ header {
     background:
         linear-gradient(rgba(20, 15, 15, .55),
         rgba(20, 15, 15, .65)),
-        url("../Images/mars-banner.jpg") center/cover no-repeat;
+        url("../images/mars-banner.jpg") center/cover no-repeat;
     display: flex;
     flex-direction: column;
     justify-content: center;
