@@ -1,247 +1,266 @@
-/* EXPLORING MARS - WEBSITE DESIGN */
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f4eee8;
-    color: #292321;
-    line-height: 1.7;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #111318;
+  color: #f5f5f5;
+  line-height: 1.6;
 }
 
-header {
-    background: #211b1b;
-    color: white;
-    padding: 18px 7%;
+.site-header {
+  min-height: 70px;
+  padding: 15px 7%;
+  background: #171a20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
+.logo {
+  color: #f07843;
+  font-size: 1.2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-decoration: none;
 }
 
-.navbar h2 {
-    color: #e87545;
-    letter-spacing: 2px;
+.main-nav {
+  display: flex;
+  gap: 25px;
 }
 
-.navbar ul {
-    display: flex;
-    list-style: none;
-    gap: 25px;
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
 }
 
-.navbar a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
+.main-nav a:hover {
+  color: #f07843;
 }
 
-.navbar a:hover {
-    color: #ef9066;
-}
-
-#menu-toggle {
-    display: none;
-    background: #b64e30;
-    color: white;
-    border: none;
-    padding: 10px 15px;
-    border-radius: 5px;
-    cursor: pointer;
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: 0;
+  color: white;
+  font-size: 1.8rem;
+  cursor: pointer;
 }
 
 .hero {
-    min-height: 570px;
-    background:
-        linear-gradient(rgba(20, 15, 15, .55),
-        rgba(20, 15, 15, .65)),
-        url("../images/mar-banner.jpg") center/cover no-repeat;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: white;
-    padding: 40px 20px;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)),
+    url("../images/mar-banner.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.eyebrow {
+  color: #f07843;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
 }
 
 .hero h1 {
-    font-size: clamp(2.5rem, 6vw, 4.8rem);
-    margin-bottom: 15px;
+  font-size: clamp(2.8rem, 7vw, 5rem);
+  line-height: 1.1;
+  margin-bottom: 20px;
 }
 
-.hero p {
-    font-size: 1.2rem;
-    margin-bottom: 25px;
+.hero-content > p:not(.eyebrow) {
+  font-size: 1.15rem;
+  margin-bottom: 30px;
+  max-width: 550px;
 }
 
-.button {
-    background: #d45c37;
-    color: white;
-    text-decoration: none;
-    padding: 13px 28px;
-    border-radius: 5px;
-    font-weight: bold;
-    transition: .3s;
+.main-button {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #e76b38;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
 }
 
-.button:hover {
-    background: #a94127;
-    transform: translateY(-3px);
+.main-button:hover {
+  background: #bd4d26;
 }
 
 .section {
-    padding: 75px 8%;
-    text-align: center;
+  padding: 80px 10%;
 }
 
 .section h2 {
-    font-size: 2.5rem;
-    color: #a6422a;
-    margin-bottom: 25px;
+  font-size: 2.4rem;
+  margin-bottom: 15px;
 }
 
-.section > p {
-    max-width: 850px;
-    margin: 0 auto 25px;
+.section-intro {
+  max-width: 750px;
+  color: #c7c7c7;
+  margin-bottom: 35px;
 }
 
-.rover-container {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 30px;
-    margin-top: 35px;
-    text-align: left;
+.about-section {
+  background: #191d24;
+}
+
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.fact-card {
+  background: #252a33;
+  padding: 25px;
+  border-radius: 8px;
+  border-bottom: 3px solid #e76b38;
+}
+
+.fact-card h3 {
+  color: #f07843;
+  margin-bottom: 10px;
+}
+
+.rover-section {
+  background: #111318;
+}
+
+.rover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
 }
 
 .rover-card {
-    background: white;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 5px 18px rgba(0,0,0,.12);
-    transition: transform .3s;
-    padding-bottom: 25px;
-}
-
-.rover-card:hover {
-    transform: translateY(-6px);
+  background: #252a33;
+  border-radius: 8px;
+  overflow: hidden;
 }
 
 .rover-card img {
-    width: 100%;
-    height: 280px;
-    object-fit: cover;
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
 }
 
-.rover-card h3 {
-    color: #a6422a;
-    font-size: 1.8rem;
-    margin: 20px 25px 10px;
+.card-content {
+  padding: 25px;
 }
 
-.rover-card p {
-    margin: 12px 25px;
+.card-content h3 {
+  color: #f07843;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
 }
 
-.rover-card a {
-    display: inline-block;
-    margin: 15px 25px;
-    color: #a6422a;
-    font-weight: bold;
-}
-
-.rover-card a:hover {
-    color: #652719;
+.discoveries-section {
+  background: #191d24;
 }
 
 .landscape {
-    width: 100%;
-    max-width: 950px;
-    max-height: 500px;
-    object-fit: cover;
-    border-radius: 12px;
-    margin-top: 20px;
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 25px;
 }
 
-footer {
-    background: #211b1b;
-    color: white;
-    text-align: center;
-    padding: 35px 20px;
+.discovery-text {
+  max-width: 800px;
 }
 
-footer p {
-    margin: 8px auto;
-    max-width: 850px;
+.discovery-text h3 {
+  color: #f07843;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
 }
 
-footer a {
-    color: #f09a72;
+.site-footer {
+  padding: 30px 10%;
+  text-align: center;
+  background: #0b0d11;
+  color: #b9b9b9;
+  font-size: 0.9rem;
+}
+
+.site-footer p + p {
+  margin-top: 8px;
 }
 
 a:focus-visible,
 button:focus-visible {
-    outline: 3px solid #e87545;
-    outline-offset: 4px;
+  outline: 3px solid #ffb17e;
+  outline-offset: 4px;
 }
 
-@media (max-width: 768px) {
-    .navbar {
-        gap: 15px;
-    }
+@media (max-width: 700px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
 
-    #menu-toggle {
-        display: block;
-    }
+  .menu-toggle {
+    display: block;
+  }
 
-    .navbar ul {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        gap: 15px;
-        padding: 15px 0;
-    }
+  .main-nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    padding-top: 20px;
+  }
 
-    .navbar ul.show {
-        display: flex;
-    }
+  .main-nav.open {
+    display: flex;
+  }
 
-    .rover-container {
-        grid-template-columns: 1fr;
-    }
+  .hero {
+    min-height: 450px;
+    padding: 65px 7%;
+  }
 
-    .hero {
-        min-height: 450px;
-    }
+  .section {
+    padding: 60px 7%;
+  }
 
-    .section {
-        padding: 55px 6%;
-    }
+  .facts-grid,
+  .rover-grid {
+    grid-template-columns: 1fr;
+  }
 
-    .section h2 {
-        font-size: 2rem;
-    }
+  .rover-card img {
+    height: 230px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        transition-duration: 0.01ms !important;
-    }
+  html {
+    scroll-behavior: auto;
+  }
 }

@@ -1,56 +1,23 @@
-cat > mars-exploration/script.js <<'EOF'
-// EXPLORING MARS - JAVASCRIPT ENHANCEMENTS
 
 const menuButton = document.getElementById("menu-toggle");
-const navigation = document.getElementById("nav-links");
+const navigation = document.getElementById("main-nav");
 
-// Mobile navigation menu
-if (menuButton && navigation) {
+menuButton.addEventListener("click", () => {
+  const isOpen = navigation.classList.toggle("open");
 
-    menuButton.addEventListener("click", function () {
+  menuButton.setAttribute("aria-expanded", isOpen);
+  menuButton.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation menu" : "Open navigation menu"
+  );
+});
 
-        const expanded =
-            menuButton.getAttribute("aria-expanded") === "true";
+const navigationLinks = navigation.querySelectorAll("a");
 
-        menuButton.setAttribute(
-            "aria-expanded",
-            String(!expanded)
-        );
-
-        navigation.classList.toggle("show");
-
-    });
-
-    // Close menu after selecting a navigation link
-    navigation.querySelectorAll("a").forEach(function(link) {
-
-        link.addEventListener("click", function() {
-
-            navigation.classList.remove("show");
-
-            menuButton.setAttribute(
-                "aria-expanded",
-                "false"
-            );
-
-        });
-
-    });
-
-    // Allow keyboard users to close menu with Escape
-    document.addEventListener("keydown", function(event) {
-
-        if (event.key === "Escape") {
-
-            navigation.classList.remove("show");
-
-            menuButton.setAttribute(
-                "aria-expanded",
-                "false"
-            );
-
-        }
-
-    });
-}
-EOF
+navigationLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    navigation.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open navigation menu");
+  });
+});

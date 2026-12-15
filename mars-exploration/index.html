@@ -2,142 +2,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore Mars and discover NASA's Curiosity and Perseverance rover missions.">
-    <title>Exploring Mars | Mars Rover Missions</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Mars, its landscape, and the rovers studying the Red Planet.">
+  <title>Exploring Mars | Discover the Red Planet</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
+  <header class="site-header">
+    <a class="logo" href="#home">MARS EXPLORATION</a>
 
-<header>
-    <nav class="navbar">
-        <h2>EXPLORING MARS</h2>
+    <button class="menu-toggle" id="menu-toggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="main-nav">
+      ☰
+    </button>
 
-        <button id="menu-toggle" aria-expanded="false"
-            aria-controls="nav-links">
-            Menu
-        </button>
-
-        <ul id="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Mars</a></li>
-            <li><a href="#rovers">Rovers</a></li>
-            <li><a href="#discoveries">Discoveries</a></li>
-        </ul>
+    <nav id="main-nav" class="main-nav">
+      <a href="#home">Home</a>
+      <a href="#about">About Mars</a>
+      <a href="#rovers">Rovers</a>
+      <a href="#discoveries">Discoveries</a>
     </nav>
-</header>
+  </header>
 
-<main>
-
-    <section id="home" class="hero">
-        <h1>Explore the Red Planet</h1>
-        <p>Discover the incredible machines exploring Mars.</p>
-        <a href="#rovers" class="button">Meet the Rovers</a>
-    </section>
-
-    <section id="about" class="section">
-        <h2>About Mars</h2>
-
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">THE RED PLANET</p>
+        <h1>Explore Mars</h1>
         <p>
-            Mars is the fourth planet from the Sun.
-            Known as the Red Planet, Mars has fascinated
-            scientists for generations. Through robotic
-            exploration, scientists study its surface,
-            atmosphere, rocks, and history.
+          Discover the planet, explore its landscape, and learn about
+          the robotic explorers helping us understand it.
         </p>
+        <a class="main-button" href="#about">Start Exploring</a>
+      </div>
     </section>
 
-    <section id="rovers" class="section">
-        <h2>Meet the Mars Rovers</h2>
+    <section class="section about-section" id="about">
+      <p class="eyebrow">OUR NEIGHBORING PLANET</p>
+      <h2>About Mars</h2>
+      <p class="section-intro">
+        Mars is the fourth planet from the Sun. It is often called
+        the Red Planet because iron minerals in its soil give its
+        surface a reddish color.
+      </p>
 
-        <div class="rover-container">
+      <div class="facts-grid">
+        <article class="fact-card">
+          <h3>Red Surface</h3>
+          <p>Iron-rich dust and rocks give Mars its familiar red appearance.</p>
+        </article>
 
-            <article class="rover-card">
-                <img src="../images/curiosity.jpg"
-                    alt="NASA Curiosity rover exploring Mars">
+        <article class="fact-card">
+          <h3>Two Moons</h3>
+          <p>Mars has two small moons named Phobos and Deimos.</p>
+        </article>
 
-                <h3>Curiosity Rover</h3>
-
-                <p>
-                    Curiosity launched November 26, 2011,
-                    and landed in Gale Crater on August 6, 2012.
-                    It investigates whether ancient Mars had
-                    conditions that could support microbial life.
-                </p>
-
-                <p><strong>Major discovery:</strong>
-                    Evidence of an ancient freshwater lake.</p>
-
-                <p><strong>Technology:</strong>
-                    Six wheels, robotic arm, cameras, and
-                    scientific laboratory instruments.</p>
-
-                <a href="https://science.nasa.gov/mission/msl-curiosity/"
-                    target="_blank" rel="noopener noreferrer">
-                    Learn more about Curiosity
-                </a>
-            </article>
-
-            <article class="rover-card">
-                <img src="../images/perseverance.jpg"
-                    alt="NASA Perseverance rover on the Martian surface">
-
-                <h3>Perseverance Rover</h3>
-
-                <p>
-                    Perseverance launched July 30, 2020,
-                    and landed in Jezero Crater on February 18, 2021.
-                    It searches for signs of ancient microbial life
-                    and collects rock samples.
-                </p>
-
-                <p><strong>Major discovery:</strong>
-                    Investigation of an ancient river delta.</p>
-
-                <p><strong>Technology:</strong>
-                    Robotic arm, advanced cameras, scientific
-                    instruments, and sample collection equipment.</p>
-
-                <a href="https://science.nasa.gov/mission/mars-2020-perseverance/"
-                    target="_blank" rel="noopener noreferrer">
-                    Learn more about Perseverance
-                </a>
-            </article>
-
-        </div>
+        <article class="fact-card">
+          <h3>Longer Days</h3>
+          <p>A day on Mars is a little longer than a day on Earth.</p>
+        </article>
+      </div>
     </section>
 
-    <section id="discoveries" class="section">
-        <h2>Discoveries on Mars</h2>
+    <section class="section rover-section" id="rovers">
+      <p class="eyebrow">ROBOTIC EXPLORERS</p>
+      <h2>Meet the Mars Rovers</h2>
+      <p class="section-intro">
+        Mars rovers are robotic vehicles that explore the planet's
+        surface and send information back to Earth.
+      </p>
 
+      <div class="rover-grid">
+        <article class="rover-card">
+          <img src="../images/curiosity.jpg"
+            alt="NASA's Curiosity rover exploring the surface of Mars">
+          <div class="card-content">
+            <h3>Curiosity</h3>
+            <p>
+              Curiosity studies the rocks and soil of Mars to learn
+              about the planet's ancient environment.
+            </p>
+          </div>
+        </article>
+
+        <article class="rover-card">
+          <img src="../images/perseverance.jpg"
+            alt="NASA's Perseverance rover on Mars">
+          <div class="card-content">
+            <h3>Perseverance</h3>
+            <p>
+              Perseverance explores Mars and collects rock samples
+              to help scientists study the planet's history.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section discoveries-section" id="discoveries">
+      <p class="eyebrow">WHAT WE HAVE LEARNED</p>
+      <h2>Discoveries on Mars</h2>
+      <p class="section-intro">
+        Robotic missions have helped scientists learn more about
+        Mars and its changing environment.
+      </p>
+
+      <img class="landscape"
+        src="../images/mars-landscape.jpg"
+        alt="A rocky landscape on the surface of Mars">
+
+      <div class="discovery-text">
+        <h3>Understanding the Red Planet</h3>
         <p>
-            Mars exploration has revealed evidence of ancient
-            water, interesting geological formations, and
-            environments that scientists continue to investigate.
+          Scientists study Martian rocks, soil, weather, and surface
+          features to understand how Mars changed over time. These
+          discoveries help researchers learn more about planets
+          and the possibility of past habitable environments.
         </p>
-
-        <img class="landscape"
-            src="../images/mars-landscape.jpg"
-            alt="Rocky landscape on the surface of Mars">
+      </div>
     </section>
+  </main>
 
-</main>
-
-<footer>
+  <footer class="site-footer">
+    <p>Exploring Mars | A Student Educational Project</p>
     <p>
-        This website was created as a student project for
-        educational purposes. NASA is not affiliated with
-        or endorsing this work.
+      This website was created as a student project for educational
+      purposes. NASA is not affiliated with or endorsing this work.
     </p>
-
-    <p>Email: <a href="mailto:your-email@example.com">
-        Contact the student creator</a></p>
-
-    <p>&copy; 2026 Exploring Mars</p>
-</footer>
-
+  </footer>
 </body>
 </html>
