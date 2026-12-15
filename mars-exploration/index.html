@@ -4,24 +4,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore Mars, its landscape, and the rovers studying the Red Planet.">
-  <title>Exploring Mars | Discover the Red Planet</title>
+  <meta name="description" content="Explore Mars and discover the robotic explorers studying the Red Planet.">
+  <title>Exploring Mars</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-
 <body>
+
+  <div class="scroll-progress" id="scroll-progress"></div>
+
   <header class="site-header">
-    <a class="logo" href="#home">MARS EXPLORATION</a>
+    <a href="#home" class="logo">MARS EXPLORATION</a>
 
     <button class="menu-toggle" id="menu-toggle"
       aria-label="Open navigation menu"
       aria-expanded="false"
-      aria-controls="main-nav">
-      ☰
-    </button>
+      aria-controls="main-nav">☰</button>
 
-    <nav id="main-nav" class="main-nav">
+    <nav class="main-nav" id="main-nav">
       <a href="#home">Home</a>
       <a href="#about">About Mars</a>
       <a href="#rovers">Rovers</a>
@@ -34,95 +34,96 @@
       <div class="hero-content">
         <p class="eyebrow">THE RED PLANET</p>
         <h1>Explore Mars</h1>
-        <p>
-          Discover the planet, explore its landscape, and learn about
-          the robotic explorers helping us understand it.
-        </p>
-        <a class="main-button" href="#about">Start Exploring</a>
+        <p>Discover the mysteries of Mars, explore its incredible landscape, and meet the robotic explorers studying the planet.</p>
+        <a href="#about" class="main-button">Start Exploring <span>→</span></a>
+      </div>
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit"></div>
+        <div class="orbit-mars"></div>
       </div>
     </section>
 
     <section class="section about-section" id="about">
-      <p class="eyebrow">OUR NEIGHBORING PLANET</p>
-      <h2>About Mars</h2>
-      <p class="section-intro">
-        Mars is the fourth planet from the Sun. It is often called
-        the Red Planet because iron minerals in its soil give its
-        surface a reddish color.
-      </p>
+      <div class="reveal">
+        <p class="eyebrow">OUR NEIGHBORING PLANET</p>
+        <h2>About Mars</h2>
+        <p class="section-intro">
+          Mars is the fourth planet from the Sun. It is known as the Red Planet because iron minerals in its soil give its surface a reddish appearance.
+        </p>
+      </div>
 
       <div class="facts-grid">
-        <article class="fact-card">
+        <article class="fact-card reveal">
+          <span class="fact-icon">🔴</span>
           <h3>Red Surface</h3>
-          <p>Iron-rich dust and rocks give Mars its familiar red appearance.</p>
+          <p>Iron-rich dust and rocks give Mars its famous red color.</p>
         </article>
 
-        <article class="fact-card">
+        <article class="fact-card reveal">
+          <span class="fact-icon">🌙</span>
           <h3>Two Moons</h3>
           <p>Mars has two small moons named Phobos and Deimos.</p>
         </article>
 
-        <article class="fact-card">
+        <article class="fact-card reveal">
+          <span class="fact-icon">⏱️</span>
           <h3>Longer Days</h3>
-          <p>A day on Mars is a little longer than a day on Earth.</p>
+          <p>A day on Mars lasts a little longer than a day on Earth.</p>
         </article>
+      </div>
+
+      <div class="fact-generator reveal">
+        <div>
+          <p class="eyebrow">DID YOU KNOW?</p>
+          <h3 id="random-fact">Mars has the largest volcano in our solar system, Olympus Mons.</h3>
+        </div>
+        <button class="fact-button" id="fact-button">Discover a Fact ✨</button>
       </div>
     </section>
 
     <section class="section rover-section" id="rovers">
-      <p class="eyebrow">ROBOTIC EXPLORERS</p>
-      <h2>Meet the Mars Rovers</h2>
-      <p class="section-intro">
-        Mars rovers are robotic vehicles that explore the planet's
-        surface and send information back to Earth.
-      </p>
+      <div class="reveal">
+        <p class="eyebrow">ROBOTIC EXPLORERS</p>
+        <h2>Meet the Mars Rovers</h2>
+        <p class="section-intro">
+          These robotic vehicles explore Mars and send valuable information back to scientists on Earth.
+        </p>
+      </div>
 
       <div class="rover-grid">
-        <article class="rover-card">
-          <img src="../images/curiosity.jpg"
-            alt="NASA's Curiosity rover exploring the surface of Mars">
+        <article class="rover-card reveal">
+          <img src="../images/curiosity.jpg" alt="Curiosity rover exploring Mars">
           <div class="card-content">
             <h3>Curiosity</h3>
-            <p>
-              Curiosity studies the rocks and soil of Mars to learn
-              about the planet's ancient environment.
-            </p>
+            <p>Curiosity explores the Martian surface and studies rocks and soil to learn about the planet's ancient environment.</p>
           </div>
         </article>
 
-        <article class="rover-card">
-          <img src="../images/perseverance.jpg"
-            alt="NASA's Perseverance rover on Mars">
+        <article class="rover-card reveal">
+          <img src="../images/perseverance.jpg" alt="Perseverance rover on Mars">
           <div class="card-content">
             <h3>Perseverance</h3>
-            <p>
-              Perseverance explores Mars and collects rock samples
-              to help scientists study the planet's history.
-            </p>
+            <p>Perseverance studies Mars and collects rock samples to help scientists understand the planet's history.</p>
           </div>
         </article>
       </div>
     </section>
 
     <section class="section discoveries-section" id="discoveries">
-      <p class="eyebrow">WHAT WE HAVE LEARNED</p>
-      <h2>Discoveries on Mars</h2>
-      <p class="section-intro">
-        Robotic missions have helped scientists learn more about
-        Mars and its changing environment.
-      </p>
+      <div class="reveal">
+        <p class="eyebrow">WHAT WE HAVE LEARNED</p>
+        <h2>Discoveries on Mars</h2>
+        <p class="section-intro">
+          Mars missions have helped scientists learn more about the planet's surface, climate, and history.
+        </p>
+      </div>
 
-      <img class="landscape"
-        src="../images/mars-landscape.jpg"
-        alt="A rocky landscape on the surface of Mars">
+      <img class="landscape reveal" src="../images/mars-landscape.jpg" alt="Rocky landscape on Mars">
 
-      <div class="discovery-text">
+      <div class="discovery-text reveal">
         <h3>Understanding the Red Planet</h3>
         <p>
-          Scientists study Martian rocks, soil, weather, and surface
-          features to understand how Mars changed over time. These
-          discoveries help researchers learn more about planets
-          and the possibility of past habitable environments.
+          Scientists study Martian rocks, soil, weather, and surface features to understand how the planet changed over time. These discoveries help researchers learn more about the history of Mars.
         </p>
       </div>
     </section>
@@ -130,10 +131,10 @@
 
   <footer class="site-footer">
     <p>Exploring Mars | A Student Educational Project</p>
-    <p>
-      This website was created as a student project for educational
-      purposes. NASA is not affiliated with or endorsing this work.
-    </p>
+    <p>This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing this work.</p>
   </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
 </body>
 </html>
